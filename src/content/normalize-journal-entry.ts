@@ -56,7 +56,7 @@ export function normalizeJournalEntry({
     /^(\d{4}-\d{2}-\d{2})(?:[_-](\d{2})[-_:]?(\d{2}))?/,
   );
   const rawDate =
-    frontmatter?.[1].match(/^date:\s*(.+)$/m)?.[1]?.trim() ??
+    frontmatter?.[1].match(/^date:\s*(.+)$/m)?.[1]?.trim().replace(/^(["'])(.*)\1$/, "$2") ??
     (filenameDate
       ? `${filenameDate[1]}${filenameDate[2] ? `T${filenameDate[2]}:${filenameDate[3] ?? "00"}:00` : ""}`
       : undefined);
