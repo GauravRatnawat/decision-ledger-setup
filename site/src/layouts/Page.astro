@@ -30,14 +30,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         <nav aria-label="Main">
           <a href={guide} aria-current={Astro.url.pathname === guide ? 'page' : undefined}>Guide</a>
           <a href={demo} aria-current={Astro.url.pathname === demo ? 'page' : undefined}>Demo</a>
-          <a href="https://github.com/GauravRatnawat/decision-ledger-setup">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://gauravratnawat.com/">Home <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
     </header>
     <slot />
     <footer class="footer wrap">
       <div><a class="footer-name" href={home}>Decision Ledger Setup</a><p>Public code. Private notes. Your own accounts.</p></div>
-      <div class="footer-links"><a href={guide}>Setup guide</a><a href="https://gauravratnawat.com/journal-recorder-agent/">Journal Recorder</a><a href="https://github.com/GauravRatnawat/decision-ledger-setup">Source code</a></div>
+      <div class="footer-links"><a href="https://gauravratnawat.com/">Home <span aria-hidden="true">↗</span></a><a href={guide}>Setup guide</a><a href="https://gauravratnawat.com/journal-recorder-agent/">Journal Recorder</a><a href="https://github.com/GauravRatnawat/decision-ledger-setup">Source code</a></div>
     </footer>
   </body>
 </html>
