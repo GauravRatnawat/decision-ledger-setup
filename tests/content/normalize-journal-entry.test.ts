@@ -90,6 +90,15 @@ tags: [security, decision]
     });
   });
 
+  it("reads quoted frontmatter dates without the quotes", () => {
+    const entry = normalizeJournalEntry({
+      markdown: `---\ndate: "2026-12-05T10:21:42+01:00"\n---\n\n# Quoted date\n`,
+      sourcePath: "example/2026-12-05_10-21_quoted-date.md",
+    });
+
+    expect(entry.metadata.date).toBe("2026-12-05T10:21:42+01:00");
+  });
+
   it("rewrites Obsidian project links in the rendered body", () => {
     const entry = normalizeJournalEntry({
       markdown: `---
